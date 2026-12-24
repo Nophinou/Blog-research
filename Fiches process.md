@@ -7,7 +7,7 @@ avec :
 - mise en contexte de l’environnement
 - besoins à la source
 - pratiques illustrées
-- workflows
+- exemples de workflows
 - bibliographie
 - liens d’ouverture vers domaines connexes
 - lien vers le document de recherche
@@ -25,7 +25,7 @@ avec :
 
 # Work session structure
 
-1. Pull from obsidian repo
+1. Pull from obsidian repo **(facultatif car sync avec PKM)**
 `git: pull` dans la palette de commandes obsidian
 
 
@@ -34,3 +34,6 @@ avec :
 `git: commit & sync` dans la palette de commandes obsidian
 
 Tout le long : mise à dispo sur le vault WIP
+
+
+nicolas_rauber1@yahoo.fr

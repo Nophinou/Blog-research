@@ -11,24 +11,17 @@
             "id": "27425a5a004d8f5e",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Blog roadmap.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "README.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-trello",
-              "title": "Blog roadmap"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ],
@@ -151,8 +144,8 @@
   "active": "27425a5a004d8f5e",
   "lastOpenFiles": [
     "Fiches process.md",
-    "README.md",
     "Blog roadmap.md",
+    "README.md",
     "04 Archives/Periodic notes/Daily notes/2026-12-24.md",
     "04 Archives/Periodic notes/Daily notes/2026-11-30.md",
     "04 Archives/Periodic notes/Daily notes",

@@ -6,18 +6,17 @@ kanban-plugin: board
 
 ## WIP
 
-- [ ] MEP environnement de travail
-	- [ ] <mark class="hltr-blue">Réorga de nophinou.com</mark>
+- [x] MEP environnement de travail
+	- [x] <mark class="hltr-blue">Réorga de nophinou.com</mark>
 	- [x] Repo github obsidian
-- [ ] Ajouter lien github vers repo vitepress
+- [ ] Trad articles narrative design existants
 
 
 ## Prépa avant streams
 
-- [ ] Trad articles narrative design existants
 - [ ] MEP chaîne (nightbot etc)
-- [ ] Décider de la licence sous laquelle tout publier
-- [ ] Contrôler autorisation de consultation en live twitch de contenu (livres, articles, vidéos)
+- [ ] Décider de la licence sous laquelle tout publier → cc by-nc-sa ? voir https://creativecommons.org/cc-licenses/
+- [ ] Contrôler autorisation de consultation en live twitch de contenu (livres, articles, vidéos) → fair use en cas d’usage lié à l’apprentissage et l’étude…
 
 
 ## Outils spécialisés
@@ -26,12 +25,12 @@ kanban-plugin: board
 - [ ] Raster graphics
 - [ ] Vector graphics
 - [ ] Motion graphics (pikimov ?)
-- [ ] Procedural graphics (pixieditor, natron, graphene)
-- [ ] Note taking → Obsidian, digital gardens, zettelkasten, slipbox, journaling, personal docs+ learning notes, LYT vs PARAn johnny decimal, etc.
+- [ ] Procedural graphics (pixieditor, natron, graphite)
+- [ ] Git / Github
+- [ ] Note taking → Obsidian, digital gardens, zettelkasten, slipbox, journaling, personal docs+ learning notes, LYT vs PARA, johnny decimal, etc.
 - [ ] Scrivener
 - [ ] GNUCash
-- [ ] Git / Github
-- [ ] Tableurs et databases
+- [ ] Tableurs → databases
 - [ ] CMS, static sites generators, vitepress
 - [ ] VS Code, IDEs + notions de codes, vocabulaire usuel
 - [ ] Frameworks et moteurs de jeu
@@ -58,11 +57,11 @@ kanban-plugin: board
 - [ ] Maths
 	- [ ] algèbre vs analyse vs géométrie vs arithmétique
 	- [ ] espaces vectoriels et affines
-	- [ ] propositions logiques, implications et contraposées, etc
+	- [ ] propositions logiques, implications et contraposées, etc → liens avec jeu de société coralie et jeu du parloir de blue prince
 - [ ] Algorithmes de compression
 - [ ] Lean language
 - [ ] Bases de cuisine et nutrition
-- [ ] Bases de certains genres du JV 
+- [ ] Bases de certains genres du JV, définis à travers le framework de Games, Design & Play
 	- [ ] metroidbrainias
 	- [ ] roguelikes
 	- [ ] deckbuilders
@@ -79,6 +78,7 @@ kanban-plugin: board
 
 - [ ] Nouvelle
 - [ ] Metroidbrainia dans Narrat
+- [ ] Assets graphiques pour chaîne, jeu, illus pour articles
 
 
 ## Annexes persos en vrac
