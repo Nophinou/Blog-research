@@ -1,0 +1,75 @@
+/*──────────────────────────────────────────────────────────────────────────*/
+/*────────────────────────────── SANDY BEACHES ─────────────────────────────*/
+/*──────────────────────────────────────────────────────────────────────────*/
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+2) {
+  --rainbow-folder-color: 172, 135, 116;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+3) {
+  --rainbow-folder-color: 186, 141, 119;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+4) {
+  --rainbow-folder-color: 192, 149, 125;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+5) {
+  --rainbow-folder-color: 199, 161, 135;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+6) {
+  --rainbow-folder-color: 207, 176, 150;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+7) {
+  --rainbow-folder-color: 214, 190, 164;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+8) {
+  --rainbow-folder-color: 172, 135, 116;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+9) {
+  --rainbow-folder-color: 186, 141, 119;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+10) {
+  --rainbow-folder-color: 192, 149, 125;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+11) {
+  --rainbow-folder-color: 199, 161, 135;
+}
+.sandy-beaches-folders .nav-folder-children > .nav-folder:nth-child(11n+12) {
+  --rainbow-folder-color: 207, 176, 150;
+}
+
+
+
+/*───────────────────────────────────────────────────────────────────────*/
+/*────────────────────────────── CLEAN NUDE ─────────────────────────────*/
+/*───────────────────────────────────────────────────────────────────────*/
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+2) {
+  --rainbow-folder-color: 149, 96, 66;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+3) {
+  --rainbow-folder-color: 183, 121, 80;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+4) {
+  --rainbow-folder-color: 208, 145, 86;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+5) {
+  --rainbow-folder-color: 218, 168, 115;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+6) {
+  --rainbow-folder-color: 227, 187, 146;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+7) {
+  --rainbow-folder-color: 232, 199, 165;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+8) {
+  --rainbow-folder-color: 149, 96, 66;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+9) {
+  --rainbow-folder-color: 183, 121, 80;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+10) {
+  --rainbow-folder-color: 208, 145, 86;
+}
+.clean-nude-folders .nav-folder-children > .nav-folder:nth-child(11n+11) {
+  --rainbow-folder-color: 218, 168, 115;
+}
+.sclean-nude-folderss .nav-folder-children > .nav-folder:nth-child(11n+12) {
+  --rainbow-folder-color: 227, 187, 146;
+}

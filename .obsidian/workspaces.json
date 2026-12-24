@@ -1,0 +1,801 @@
+{
+  "workspaces": {
+    "Courses": {
+      "main": {
+        "id": "420b87d7df42031f",
+        "type": "split",
+        "children": [
+          {
+            "id": "a913da4bd808e27e",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0f2f8a58470dbb52",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02 Responsabilités/Matériel et financier/Courses.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Courses"
+                }
+              },
+              {
+                "id": "fedc8b909eb542bf",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02 Responsabilités/Bien-être/Cuisine/Recettes.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Recettes"
+                }
+              }
+            ],
+            "stacked": true
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c316e11cfdcc0b14",
+        "type": "split",
+        "children": [
+          {
+            "id": "db16af08e06dc5ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "dc3c85bae7bd82ec",
+                "type": "leaf",
+                "state": {
+                  "type": "notebook-navigator",
+                  "state": {},
+                  "icon": "notebook-navigator",
+                  "title": "Notebook Navigator"
+                }
+              },
+              {
+                "id": "094831f5d905bca7",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "98f8c73853c3ab76",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "pal",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "byCreatedTime"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "bfdf6d8eb1d3d496",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              },
+              {
+                "id": "3fea092fee193724",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02 Responsabilités/Matériel et financier/Courses.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Courses"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 523.5,
+        "collapsed": true
+      },
+      "right": {
+        "id": "3850f0723e5df90c",
+        "type": "split",
+        "children": [
+          {
+            "id": "fb78046ba310f688",
+            "type": "tabs",
+            "dimension": 64.43798449612403,
+            "children": [
+              {
+                "id": "2e4e1e41273b8828",
+                "type": "leaf",
+                "state": {
+                  "type": "custom-frames-ticktick",
+                  "state": {},
+                  "icon": "lucide-circle-check",
+                  "title": "TickTick"
+                }
+              },
+              {
+                "id": "2619d46286160e60",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "978566abd10238af",
+                "type": "leaf",
+                "state": {
+                  "type": "footnotes",
+                  "state": {
+                    "file": "03 Intérêts/Jeux/BDD/Dead Cells.md"
+                  },
+                  "icon": "lucide-file-signature",
+                  "title": "Footnotes"
+                }
+              },
+              {
+                "id": "89ed3ace340c3647",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "00 INBOX/Réorientation - formation.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              },
+              {
+                "id": "ac487d87c31002a0",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "02 Responsabilités/Matériel et financier/Courses.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              }
+            ],
+            "currentTab": 3
+          },
+          {
+            "id": "8c2c87d3d00f0a0d",
+            "type": "tabs",
+            "dimension": 35.56201550387597,
+            "children": [
+              {
+                "id": "a3fd72da3d12bc80",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {
+                    "file": "00 INBOX/Réorientation - formation.md"
+                  },
+                  "icon": "lucide-info",
+                  "title": "File properties"
+                }
+              },
+              {
+                "id": "38076911a5083d22",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": true,
+                    "searchQuery": "moc"
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "e931480e32d9dd7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "04 Archives/Periodic notes/Daily notes/2026-08-13.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 403.5,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "templater-obsidian:Templater": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "markdown-importer:Open format converter": false,
+          "random-note:Open random note": false,
+          "audio-recorder:Start/stop recording": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "obsidian-custom-frames:Open Google Calendar": false,
+          "notion-like-tables:Create loom": false,
+          "dbfolder:Create a new database table": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "obsidian-kanban:Create new board": false,
+          "darlal-switcher-plus:Open in Headings Mode": false,
+          "darlal-switcher-plus:Open Symbols for the active editor": false,
+          "notebook-navigator:Notebook Navigator": false
+        }
+      },
+      "active": "0f2f8a58470dbb52",
+      "mtime": "2026-09-05T04:29:50+02:00",
+      "workspaces-plus:settings-v1": {
+        "trackedFiles": {
+          "0f2f8a58470dbb52": "02 Responsabilités/Matériel et financier/Courses.md",
+          "fedc8b909eb542bf": "02 Responsabilités/Bien-être/Cuisine/Recettes.md"
+        },
+        "explorerFoldState": [
+          "01 Projets",
+          "02 Responsabilités",
+          "02 Responsabilités/Bien-être",
+          "03 Intérêts",
+          "03 Intérêts/Écriture",
+          "03 Intérêts/Écriture/Elroh",
+          "03 Intérêts/Game design",
+          "04 Archives",
+          "04 Archives/Templates Obsidian"
+        ]
+      }
+    },
+    "Elroh": {
+      "main": {
+        "id": "420b87d7df42031f",
+        "type": "split",
+        "children": [
+          {
+            "id": "a913da4bd808e27e",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "cf184b9099498172",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "03 Intérêts/Écriture/Elroh/Brut/elroh transcription.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "elroh transcription"
+                }
+              },
+              {
+                "id": "0f2f8a58470dbb52",
+                "type": "leaf",
+                "state": {
+                  "type": "excalidraw",
+                  "state": {
+                    "file": "03 Intérêts/Écriture/Technique/KM Weiland's story structure.md"
+                  },
+                  "icon": "excalidraw-icon",
+                  "title": "KM Weiland's story structure"
+                }
+              },
+              {
+                "id": "fedc8b909eb542bf",
+                "type": "leaf",
+                "state": {
+                  "type": "excalidraw",
+                  "state": {
+                    "file": "03 Intérêts/Écriture/Elroh/valeurs elroh.md"
+                  },
+                  "icon": "excalidraw-icon",
+                  "title": "valeurs elroh"
+                }
+              }
+            ],
+            "currentTab": 2,
+            "stacked": true
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c316e11cfdcc0b14",
+        "type": "split",
+        "children": [
+          {
+            "id": "db16af08e06dc5ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "dc3c85bae7bd82ec",
+                "type": "leaf",
+                "state": {
+                  "type": "notebook-navigator",
+                  "state": {},
+                  "icon": "notebook-navigator",
+                  "title": "Notebook Navigator"
+                }
+              },
+              {
+                "id": "094831f5d905bca7",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "98f8c73853c3ab76",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "pal",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "byCreatedTime"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "bfdf6d8eb1d3d496",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              },
+              {
+                "id": "3fea092fee193724",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02 Responsabilités/Matériel et financier/Courses.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Courses"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 523.5,
+        "collapsed": true
+      },
+      "right": {
+        "id": "3850f0723e5df90c",
+        "type": "split",
+        "children": [
+          {
+            "id": "fb78046ba310f688",
+            "type": "tabs",
+            "dimension": 64.43798449612403,
+            "children": [
+              {
+                "id": "2e4e1e41273b8828",
+                "type": "leaf",
+                "state": {
+                  "type": "custom-frames-ticktick",
+                  "state": {},
+                  "icon": "lucide-circle-check",
+                  "title": "TickTick"
+                }
+              },
+              {
+                "id": "2619d46286160e60",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "978566abd10238af",
+                "type": "leaf",
+                "state": {
+                  "type": "footnotes",
+                  "state": {
+                    "file": "03 Intérêts/Jeux/BDD/Dead Cells.md"
+                  },
+                  "icon": "lucide-file-signature",
+                  "title": "Footnotes"
+                }
+              },
+              {
+                "id": "89ed3ace340c3647",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "04 Archives/Periodic notes/Daily notes/2026-08-22.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              },
+              {
+                "id": "ac487d87c31002a0",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "02 Responsabilités/Matériel et financier/Courses.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              }
+            ],
+            "currentTab": 3
+          },
+          {
+            "id": "8c2c87d3d00f0a0d",
+            "type": "tabs",
+            "dimension": 35.56201550387597,
+            "children": [
+              {
+                "id": "a3fd72da3d12bc80",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {
+                    "file": "04 Archives/Periodic notes/Daily notes/2026-08-22.md"
+                  },
+                  "icon": "lucide-info",
+                  "title": "File properties"
+                }
+              },
+              {
+                "id": "38076911a5083d22",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": true,
+                    "searchQuery": "moc"
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "e931480e32d9dd7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "04 Archives/Periodic notes/Daily notes/2026-08-13.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 403.5,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "templater-obsidian:Templater": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "markdown-importer:Open format converter": false,
+          "random-note:Open random note": false,
+          "audio-recorder:Start/stop recording": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "obsidian-custom-frames:Open Google Calendar": false,
+          "notion-like-tables:Create loom": false,
+          "dbfolder:Create a new database table": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "obsidian-kanban:Create new board": false,
+          "darlal-switcher-plus:Open in Headings Mode": false,
+          "darlal-switcher-plus:Open Symbols for the active editor": false,
+          "notebook-navigator:Notebook Navigator": false
+        }
+      },
+      "active": "fedc8b909eb542bf",
+      "mtime": "2026-09-06T09:06:01+02:00",
+      "workspaces-plus:settings-v1": {
+        "trackedFiles": {
+          "cf184b9099498172": "03 Intérêts/Écriture/Elroh/Brut/elroh transcription.md",
+          "0f2f8a58470dbb52": "03 Intérêts/Écriture/Technique/KM Weiland's story structure.md",
+          "fedc8b909eb542bf": "03 Intérêts/Écriture/Elroh/valeurs elroh.md"
+        },
+        "explorerFoldState": [
+          "01 Projets",
+          "02 Responsabilités",
+          "02 Responsabilités/Bien-être",
+          "03 Intérêts",
+          "03 Intérêts/Écriture",
+          "03 Intérêts/Écriture/Elroh",
+          "03 Intérêts/Game design",
+          "04 Archives",
+          "04 Archives/Templates Obsidian"
+        ]
+      }
+    },
+    "Weiland": {
+      "main": {
+        "id": "420b87d7df42031f",
+        "type": "split",
+        "children": [
+          {
+            "id": "d9e2941df4ca7874",
+            "type": "tabs",
+            "dimension": 30.166931637519873,
+            "children": [
+              {
+                "id": "01452d888045c147",
+                "type": "leaf",
+                "state": {
+                  "type": "image",
+                  "state": {
+                    "file": "05 Attachments/screenshot weiland.png"
+                  },
+                  "icon": "lucide-image",
+                  "title": "screenshot weiland"
+                }
+              }
+            ]
+          },
+          {
+            "id": "430681dfffecc51b",
+            "type": "tabs",
+            "dimension": 69.83306836248012,
+            "children": [
+              {
+                "id": "edeb067b4269475f",
+                "type": "leaf",
+                "state": {
+                  "type": "excalidraw",
+                  "state": {
+                    "file": "03 Intérêts/Écriture/Technique/KM Weiland's story structure.md"
+                  },
+                  "icon": "excalidraw-icon",
+                  "title": "KM Weiland's story structure"
+                }
+              },
+              {
+                "id": "02e69e842c6a2566",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "03 Intérêts/Écriture/Elroh/Noms.md",
+                    "mode": "preview",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Noms"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "b20513532088da2a",
+        "type": "mobile-drawer",
+        "children": [],
+        "currentTab": 0
+      },
+      "right": {
+        "id": "c2c0f6a418c92592",
+        "type": "mobile-drawer",
+        "children": [],
+        "currentTab": 0
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "markdown-importer:Open format converter": false,
+          "random-note:Open random note": false,
+          "audio-recorder:Start/stop recording": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "notion-like-tables:Create loom": false,
+          "dbfolder:Create a new database table": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "obsidian-kanban:Create new board": false,
+          "darlal-switcher-plus:Open in Headings Mode": false,
+          "darlal-switcher-plus:Open Symbols for the active editor": false,
+          "notebook-navigator:Notebook Navigator": false
+        }
+      },
+      "active": "01452d888045c147",
+      "mtime": "2026-09-28T04:37:00+02:00",
+      "workspaces-plus:settings-v1": {
+        "trackedFiles": {
+          "01452d888045c147": "05 Attachments/screenshot weiland.png",
+          "edeb067b4269475f": "03 Intérêts/Écriture/Technique/KM Weiland's story structure.md",
+          "02e69e842c6a2566": "03 Intérêts/Écriture/Elroh/Noms.md"
+        },
+        "explorerFoldState": [
+          "01 Projets",
+          "02 Responsabilités",
+          "02 Responsabilités/Bien-être",
+          "03 Intérêts",
+          "03 Intérêts/Écriture",
+          "03 Intérêts/Écriture/Elroh",
+          "03 Intérêts/Game design",
+          "04 Archives",
+          "04 Archives/Templates Obsidian"
+        ]
+      }
+    }
+  },
+  "active": "Courses"
+}

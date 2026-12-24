@@ -26,7 +26,11 @@ avec :
 # Work session structure
 
 1. Pull from obsidian repo
+`git: pull` dans la palette de commandes obsidian
+
+
 2. Work
 3. Push to repo
+`git: push` dans la palette de commandes obsidian
 
 Tout le long : mise à dispo sur le vault WIP

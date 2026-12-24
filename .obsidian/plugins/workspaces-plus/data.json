@@ -1,0 +1,18 @@
+{
+  "showInstructions": true,
+  "showDeletePrompt": true,
+  "saveOnSwitch": false,
+  "saveOnChange": false,
+  "workspaceSettings": false,
+  "systemDarkMode": false,
+  "globalSettings": {},
+  "activeWorkspaceDesktop": "Courses",
+  "activeWorkspaceMobile": "Courses",
+  "reloadLivePreview": false,
+  "workspaceSwitcherRibbon": false,
+  "modeSwitcherRibbon": false,
+  "replaceNativeRibbon": false,
+  "trackOpenFiles": true,
+  "preserveRibbon": false,
+  "restoreLayoutOnStartup": false
+}

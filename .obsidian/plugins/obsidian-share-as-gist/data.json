@@ -1,0 +1,6 @@
+{
+  "includeFrontMatter": true,
+  "enableUpdatingGistsAfterCreation": true,
+  "enableAutoSaving": true,
+  "showAutoSaveNotice": true
+}

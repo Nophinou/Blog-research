@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "title": "Pile perso",
+      "path": "03 Intérêts/Pile perso.md"
+    },
+    {
+      "type": "file",
+      "title": "Panthéon culture",
+      "path": "03 Intérêts/Panthéon culture.md"
+    },
+    {
+      "type": "file",
+      "title": "Recettes de cuisine",
+      "path": "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md"
+    },
+    {
+      "type": "file",
+      "title": "PKM canvas",
+      "path": "04 Archives/PKM/00 PKM canvas.canvas"
+    },
+    {
+      "type": "file",
+      "title": "Dashboard Elroh",
+      "path": "03 Intérêts/Elroh/Dashboard Elroh.md"
+    },
+    {
+      "type": "file",
+      "title": "Elroh",
+      "path": "03 Intérêts/Écriture/Elroh/Elroh.md"
+    }
+  ]
+}

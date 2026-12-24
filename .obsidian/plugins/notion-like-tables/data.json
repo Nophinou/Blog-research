@@ -1,0 +1,20 @@
+{
+  "logLevel": "off",
+  "createAtObsidianAttachmentFolder": true,
+  "customFolderForNewFiles": "",
+  "removeMarkdownOnExport": true,
+  "defaultEmbedWidth": "100%",
+  "defaultEmbedHeight": "1000px",
+  "hasMigratedTo800": true,
+  "showWelcomeModal": false,
+  "defaultFrozenColumnCount": 1,
+  "pluginVersion": "8.16.1",
+  "showWhatsNewModal": true,
+  "shouldDebug": false,
+  "showSupportModal": true,
+  "showDonationModal": true,
+  "exportRenderMarkdown": true,
+  "hasMigratedTo700": true,
+  "customFolderForNewTables": "",
+  "nameWithActiveFileNameAndTimestamp": false
+}

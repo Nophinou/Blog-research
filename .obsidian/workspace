@@ -1,0 +1,152 @@
+{
+  "main": {
+    "id": "420b87d7df42031f",
+    "type": "split",
+    "children": [
+      {
+        "id": "97dfd8343fb18dd3",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "01 🛠️ Projets/Pile à consulter.md",
+            "mode": "source",
+            "source": true
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c316e11cfdcc0b14",
+    "type": "split",
+    "children": [
+      {
+        "id": "db16af08e06dc5ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "094831f5d905bca7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "98f8c73853c3ab76",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "a42cc7fb3e0f3bed",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 216
+  },
+  "right": {
+    "id": "3850f0723e5df90c",
+    "type": "split",
+    "children": [
+      {
+        "id": "d945810f2ae89e8f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f38a1eb02b90c2d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01 🛠️ Projets/Pile à consulter.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "e931480e32d9dd7d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01 🛠️ Projets/Pile à consulter.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "38076911a5083d22",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "89ed3ace340c3647",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01 🛠️ Projets/Pile à consulter.md"
+              }
+            }
+          },
+          {
+            "id": "f34c73ed614ec0b7",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 206.5
+  },
+  "active": "97dfd8343fb18dd3",
+  "lastOpenFiles": [
+    "03 🎓 Intérêts/Squadron/Analyse.md",
+    "05 📎 Attachments/Excalidraw/Schéma Squadron.excalidraw.md",
+    "03 🎓 Intérêts/PKM/Mes outils informatiques.md",
+    "01 🛠️ Projets/Pile à consulter.md",
+    "Test.md",
+    "01 🛠️ Projets/CelesteHub/To do.md",
+    "03 🎓 Intérêts/PKM/HTML cheatsheet.md",
+    "04 📁 Archives/Templates Obsidian/Base par défaut.md",
+    "01 🛠️ Projets/CelesteHub/Log.md",
+    "dsfsd.md"
+  ]
+}

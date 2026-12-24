@@ -1,0 +1,137 @@
+{
+  "main": {
+    "id": "420b87d7df42031f",
+    "type": "split",
+    "children": [
+      {
+        "id": "d06abd32c742be10",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "034ad76560d1e082",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md",
+                "mode": "preview",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fd11f2804654d6c2",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "7018779488eb7cd2",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical"
+          }
+        }
+      },
+      {
+        "id": "98a1e0358d49b16c",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          }
+        }
+      },
+      {
+        "id": "92bd98c3691f5393",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true
+          }
+        }
+      },
+      {
+        "id": "b7f9f41ec8eab8ad",
+        "type": "leaf",
+        "state": {
+          "type": "starred",
+          "state": {}
+        }
+      }
+    ]
+  },
+  "right": {
+    "id": "533cd3d94c64f1ef",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "5eeb747dcc06d07b",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          }
+        }
+      },
+      {
+        "id": "ae862b3ae75290fa",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          }
+        }
+      },
+      {
+        "id": "2d53f22a5feb358e",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md"
+          }
+        }
+      }
+    ]
+  },
+  "active": "034ad76560d1e082",
+  "lastOpenFiles": [
+    "00 INBOX/Coralie .md",
+    "02 Vie/Bien-être/Recettes de cuisine/Index recettes.md",
+    "02 Vie/Bien-être/Recettes de cuisine/Poêlée du sud façon chakchouka.md",
+    "02 Vie/Bien-être/Restaurants/Instant Bohème Café.md",
+    "02 Vie/Matériel et financier/plaques cuisson.md",
+    "02 Vie/Bien-être/Recettes de cuisine/Soupe à l'oignon.md",
+    "00 INBOX/plaques cuisson.md",
+    "04 Archives/PKM/Obsidian.md",
+    "03 Intérêts/Fura/Hvedrungr.md",
+    "03 Intérêts/Fura/Fura.md"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "immediateReplace": true,
+  "suggester": true,
+  "historyPriority": true,
+  "historyLimit": 100,
+  "history": [
+    ":hospital:",
+    ":muscle:",
+    ":rabbit:",
+    ":heartbeat:",
+    ":thumbsup:",
+    ":disappointed:",
+    ":man_shrugging:",
+    ":clock1030:",
+    ":balance_scale:",
+    ":zap:",
+    ":fire:",
+    ":factory:",
+    ":stop_sign:"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "path": "02 Responsabilités/Bien-être/Recettes de cuisine/00 Index recettes.md",
+      "ctime": 1683050925956
+    },
+    {
+      "type": "file",
+      "path": "03 Intérêts/PKM/00 PKM canvas.canvas",
+      "ctime": 1683050925956
+    },
+    {
+      "type": "file",
+      "ctime": 1683095925428,
+      "path": "HOME.md",
+      "title": "HOME"
+    },
+    {
+      "type": "file",
+      "ctime": 1686304915906,
+      "path": "01 Projets/Appartement.md",
+      "title": "Appartement"
+    },
+    {
+      "type": "group",
+      "ctime": 1700743068847,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1685851460657,
+          "path": "03 Intérêts/PKM/Obsidian.md",
+          "title": "Obsidian"
+        },
+        {
+          "type": "file",
+          "ctime": 1692246695818,
+          "path": "03 Intérêts/PKM/00 PKM.canvas"
+        }
+      ],
+      "title": "PKM"
+    },
+    {
+      "type": "group",
+      "ctime": 1700743096977,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1700736103953,
+          "path": "02 Responsabilités/Bien-être/Cuisine/Recettes.md",
+          "title": "Recettes"
+        }
+      ],
+      "title": "Pratique"
+    },
+    {
+      "type": "group",
+      "ctime": 1700743129382,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1785432138330,
+          "path": "03 Intérêts/Écriture/Technique/Storytelling.md",
+          "title": ""
+        },
+        {
+          "type": "file",
+          "ctime": 1726991762423,
+          "path": "01 Projets/Silent crowns/Silent crowns.md",
+          "title": "Silent crowns"
+        },
+        {
+          "type": "file",
+          "path": "03 Intérêts/Écriture/Elroh/Elroh.md",
+          "ctime": 1683050925956
+        },
+        {
+          "type": "file",
+          "path": "03 Intérêts/Pile perso.md",
+          "ctime": 1683050925956,
+          "title": "Pile perso"
+        },
+        {
+          "type": "file",
+          "path": "03 Intérêts/Panthéon culture.md",
+          "ctime": 1683050925956
+        }
+      ],
+      "title": "Culture"
+    }
+  ]
+}
