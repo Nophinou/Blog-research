@@ -9,6 +9,7 @@ kanban-plugin: board
 - [ ] MEP environnement de travail
 	- [ ] <mark class="hltr-blue">Réorga de nophinou.com</mark>
 	- [x] Repo github obsidian
+- [ ] Ajouter lien github vers repo vitepress
 
 
 ## Prépa avant streams

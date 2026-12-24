@@ -31,6 +31,6 @@ avec :
 
 2. Work
 3. Push to repo
-`git: push` dans la palette de commandes obsidian
+`git: commit & sync` dans la palette de commandes obsidian
 
 Tout le long : mise à dispo sur le vault WIP
