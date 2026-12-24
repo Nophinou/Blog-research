@@ -8,7 +8,7 @@ kanban-plugin: board
 
 - [ ] MEP environnement de travail
 	- [ ] <mark class="hltr-blue">Réorga de nophinou.com</mark>
-	- [ ] Repo github obsidian
+	- [x] Repo github obsidian
 
 
 ## Prépa avant streams
