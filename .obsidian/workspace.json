@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README.md"
+              "title": "README"
             }
           }
         ],
@@ -150,7 +150,7 @@
   "active": "0ef3f89044f68e22",
   "lastOpenFiles": [
     "Fiches process.md",
-    "README.md.md",
+    "README.md",
     "Blog roadmap.md",
     "04 Archives/Periodic notes/Daily notes/2026-12-24.md",
     "04 Archives/Periodic notes/Daily notes/2026-11-30.md",
