@@ -16,7 +16,9 @@ kanban-plugin: board
 
 - [ ] MEP chaîne (nightbot etc)
 - [ ] Décider de la licence sous laquelle tout publier → cc by-nc-sa ? voir https://creativecommons.org/cc-licenses/
+- [ ] MEP browser stream
 - [ ] Contrôler autorisation de consultation en live twitch de contenu (livres, articles, vidéos) → fair use en cas d’usage lié à l’apprentissage et l’étude…
+- [ ] trouver host pour fichiers à dl
 
 
 ## Outils spécialisés
@@ -107,6 +109,7 @@ kanban-plugin: board
 - [ ] jeux indés méconnus
 - [ ] livres
 - [ ] digital gardens, personal wikis
+- [ ] notes de flux sur oeuvres consommées
 - [ ] <mark class="hltr-green">Adulting</mark>
 - [ ] Haircut
 - [ ] Fixer des trucs au mur

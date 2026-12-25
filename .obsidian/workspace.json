@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools/Raster graphics.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": null,
@@ -21,24 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Raster graphics"
-            }
-          },
-          {
-            "id": "7fc9dfc9edfcd232",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Learning/Long form storytelling.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Long form storytelling"
+              "title": "README"
             }
           }
         ],
@@ -86,23 +69,12 @@
               "icon": "lucide-search",
               "title": "Search"
             }
-          },
-          {
-            "id": "76201f33de0c6386",
-            "type": "leaf",
-            "state": {
-              "type": "notebook-navigator",
-              "state": {},
-              "icon": "notebook-navigator",
-              "title": "Notebook Navigator"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 445.5
+    "width": 220.5
   },
   "right": {
     "id": "e5fb6e546a62c4f4",
@@ -154,15 +126,14 @@
       "obsidian-kanban:Create new board": false,
       "darlal-switcher-plus:Open in Headings Mode": false,
       "darlal-switcher-plus:Open Symbols for the active editor": false,
-      "notebook-navigator:Notebook Navigator": false,
       "obsidian-git:Open Git source control": false
     }
   },
   "active": "27425a5a004d8f5e",
   "lastOpenFiles": [
-    "Learning/Long form storytelling.md",
     "Blog roadmap.md",
     "Tools/Raster graphics.md",
+    "Learning/Long form storytelling.md",
     "Doing/Metroidbrainia Narrat.md",
     "Doing/Nouvelle.md",
     "README.md",
